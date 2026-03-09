@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gửi em ngày 8/3</title>
+  <meta name="description" content="Một món quà nhỏ dành cho Quỳnh Như ngày 8/3" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Be+Vietnam+Pro:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="loading-screen" class="loading-screen">
+    <div class="loading-bg"></div>
+    <div class="loading-center">
+      <div class="loading-flower"></div>
+      <p class="loading-kicker">Một món quà đang được mở ra...</p>
+      <h1 class="loading-title">Dành riêng cho Quỳnh Như</h1>
+      <div class="loading-bar">
+        <span id="loading-progress"></span>
+      </div>
+      <p id="loading-percent" class="loading-percent">0%</p>
+    </div>
+  </div>
+
+  <div class="page-shell">
+    <div class="global-noise"></div>
+    <div class="ambient ambient-1"></div>
+    <div class="ambient ambient-2"></div>
+    <div class="mist mist-1"></div>
+    <div class="mist mist-2"></div>
+    <div id="petals-layer" class="petals-layer"></div>
+    <div id="sparkle-layer" class="sparkle-layer"></div>
+    <div id="hearts-layer" class="hearts-layer"></div>
+
+    <header class="topbar">
+      <div class="brand">08<span>/03</span></div>
+      <div class="top-actions">
+        <button id="music-toggle" class="glass-btn" aria-label="Bật hoặc tắt nhạc">
+          <span class="btn-icon">♪</span>
+          <span id="music-label">Bật nhạc</span>
+        </button>
+        <button id="gift-trigger" class="primary-btn" aria-label="Mở món quà">
+          <span>Mở món quà</span>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" id="hero">
+        <div class="hero-parallax hero-bg"></div>
+        <div class="hero-parallax hero-overlay"></div>
+        <div class="hero-parallax hero-light"></div>
+
+        <div class="hero-content">
+          <p class="hero-kicker reveal">Ngày Quốc tế Phụ nữ · 08 / 03</p>
+          <h1 class="hero-title reveal reveal-delay-1">
+            Giữa một hoàng hôn dịu dàng,
+            <span>em là điều đẹp nhất anh muốn giữ lại.</span>
+          </h1>
+          <p class="hero-desc reveal reveal-delay-2">
+            Không cần quá nhiều điều phô trương,
+            chỉ mong món quà nhỏ này có thể thay anh nói với em rằng:
+            em thật sự rất đặc biệt.
+          </p>
+
+          <div class="hero-actions reveal reveal-delay-3">
+            <a href="#reveal" class="primary-btn">Xem điều đặc biệt</a>
+            <a href="#wish" class="ghost-btn">Đọc lời chúc</a>
+          </div>
+        </div>
+
+        <div class="hero-floating-card reveal reveal-delay-4">
+          <div class="mini-portrait">
+            <img src="assets/quynh-nhu.jpg" alt="Quỳnh Như" />
+            <div class="mini-portrait-shine"></div>
+          </div>
+          <div class="mini-portrait-text">
+            <span>For Quỳnh Như</span>
+            <strong>Một phiên bản dịu dàng của hoàng hôn</strong>
+          </div>
+        </div>
+
+        <div class="scroll-indicator">
+          <span></span>
+          <p>Kéo xuống để cảm nhận</p>
+        </div>
+      </section>
+
+      <section class="section reveal-section" id="reveal">
+        <div class="section-head reveal">
+          <p class="section-kicker">Cinematic Reveal</p>
+          <h2 class="section-title">Bức ảnh duy nhất, nhưng là trung tâm của cả món quà</h2>
+        </div>
+
+        <div class="cinematic-stage">
+          <div class="portrait-halo"></div>
+          <div class="portrait-frame reveal reveal-up">
+            <div class="portrait-backdrop"></div>
+            <div class="portrait-glass"></div>
+            <div class="portrait-scan"></div>
+            <div class="portrait-shine"></div>
+            <img src="assets/quynh-nhu.jpg" alt="Chân dung Quỳnh Như" class="main-portrait" />
+            <div class="portrait-caption">
+              <p>Quỳnh Như</p>
+              <span>Một vẻ đẹp dịu dàng, đủ làm mọi khung cảnh trở nên mềm lại.</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="reuse-grid">
+          <article class="premium-card reveal reveal-up">
+            <div class="card-media card-media-soft">
+              <img src="assets/quynh-nhu.jpg" alt="Quỳnh Như dịu dàng" class="crop-left" />
+              <div class="card-shimmer"></div>
+            </div>
+            <div class="card-content">
+              <p class="card-tag">Dịu dàng</p>
+              <h3>Không cần quá rực rỡ, em vẫn đủ nổi bật</h3>
+              <p>
+                Có những người không cần cố gắng để tỏa sáng,
+                bởi bản thân sự hiện diện của họ đã là một cảm giác rất riêng.
+              </p>
+            </div>
+          </article>
+
+          <article class="premium-card polaroid-card reveal reveal-up reveal-delay-1">
+            <div class="card-media card-media-polaroid">
+              <img src="assets/quynh-nhu.jpg" alt="Khoảnh khắc của Quỳnh Như" class="crop-center" />
+            </div>
+            <div class="card-content">
+              <p class="card-tag">Khoảnh khắc</p>
+              <h3>Một tấm hình, nhiều cảm xúc</h3>
+              <p>
+                Chỉ cần một khung hình thôi cũng đủ khiến anh muốn dừng lại lâu hơn,
+                như cách người ta đứng trước một buổi chiều đẹp mà chưa nỡ rời đi.
+              </p>
+            </div>
+          </article>
+
+          <article class="premium-card reveal reveal-up reveal-delay-2">
+            <div class="card-media card-media-blur">
+              <div class="media-bg-blur">
+                <img src="assets/quynh-nhu.jpg" alt="Quỳnh Như" />
+              </div>
+              <img src="assets/quynh-nhu.jpg" alt="Quỳnh Như premium portrait" class="crop-zoom" />
+              <div class="card-shimmer"></div>
+            </div>
+            <div class="card-content">
+              <p class="card-tag">Ấn tượng</p>
+              <h3>Em làm mọi thứ xung quanh trở nên mềm và ấm hơn</h3>
+              <p>
+                Có lẽ điều đẹp nhất không phải chỉ là gương mặt hay ánh nhìn,
+                mà là cảm giác yên bình em để lại.
+              </p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section wish-section" id="wish">
+        <div class="wish-shell">
+          <div class="wish-content reveal reveal-up">
+            <p class="section-kicker">Lời chúc dành cho em</p>
+            <h2 class="section-title">Chúc em một ngày 8/3 thật dịu dàng như chính em</h2>
+            <div class="wish-text">
+              <p>
+                Anh mong hôm nay em sẽ nhận được thật nhiều yêu thương,
+                nhiều nụ cười và những điều khiến trái tim mình thấy nhẹ nhõm.
+              </p>
+              <p>
+                Mong em luôn được trân trọng, được nâng niu,
+                và vẫn giữ được sự dịu dàng rất riêng của mình giữa mọi bộn bề.
+              </p>
+              <p>
+                Nếu có một điều anh muốn gửi đến em trong ngày đặc biệt này,
+                thì đó là: em xứng đáng với những điều đẹp đẽ nhất —
+                không chỉ hôm nay, mà là trong thật nhiều ngày về sau nữa.
+              </p>
+              <p class="wish-sign">
+                Chúc Quỳnh Như luôn rạng rỡ, bình yên và hạnh phúc.  
+                <span>Happy Women’s Day ✨</span>
+              </p>
+            </div>
+          </div>
+
+          <div class="wish-side-card reveal reveal-up reveal-delay-1">
+            <div class="wish-side-card-inner">
+              <p class="floating-quote">“Em là phần dịu nhất trong một ngày rất dài.”</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section traits-section" id="traits">
+        <div class="section-head reveal">
+          <p class="section-kicker">Điều đặc biệt ở em</p>
+          <h2 class="section-title">Có những nét rất riêng khiến em trở nên đáng nhớ</h2>
+        </div>
+
+        <div class="traits-grid">
+          <article class="trait-card reveal reveal-up">
+            <span class="trait-no">01</span>
+            <h3>Sự dịu dàng</h3>
+            <p>
+              Là kiểu dịu dàng không ồn ào, nhưng đủ để người khác cảm thấy dễ chịu và muốn ở gần.
+            </p>
+          </article>
+
+          <article class="trait-card reveal reveal-up reveal-delay-1">
+            <span class="trait-no">02</span>
+            <h3>Nét cuốn hút riêng</h3>
+            <p>
+              Không cần phải giống ai cả, vì chính sự tự nhiên của em đã là điều khiến em khác biệt.
+            </p>
+          </article>
+
+          <article class="trait-card reveal reveal-up reveal-delay-2">
+            <span class="trait-no">03</span>
+            <h3>Cảm giác rất ấm</h3>
+            <p>
+              Ở cạnh em có một cảm giác mềm lại, như thể mọi thứ cũng trở nên nhẹ nhàng hơn một chút.
+            </p>
+          </article>
+
+          <article class="trait-card reveal reveal-up reveal-delay-3">
+            <span class="trait-no">04</span>
+            <h3>Vẻ đẹp có chiều sâu</h3>
+            <p>
+              Không chỉ đẹp ở ánh nhìn đầu tiên, mà càng ngắm lại càng thấy em có một sức hút rất riêng.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section ending-section" id="ending">
+        <div class="ending-bg"></div>
+        <div class="ending-content reveal reveal-up">
+          <p class="section-kicker">Một lời cuối</p>
+          <h2 class="section-title">
+            Cảm ơn em vì đã xuất hiện theo một cách rất đẹp,
+            rất nhẹ, nhưng đủ để người ta nhớ lâu.
+          </h2>
+          <p class="ending-text">
+            Món quà này có thể nhỏ thôi,
+            nhưng là tất cả sự chân thành anh muốn gửi tới em trong ngày 8/3.
+            Mong rằng khi nhìn thấy nó, em sẽ mỉm cười một chút.
+          </p>
+
+          <div class="ending-actions">
+            <a href="#hero" class="ghost-btn">Xem lại từ đầu</a>
+            <button id="final-heart-btn" class="primary-btn">Chạm nhẹ một lần nữa</button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>Dành cho Quỳnh Như · với tất cả sự dịu dàng</p>
+    </footer>
+  </div>
+
+  <audio id="bg-music" preload="auto"></audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
